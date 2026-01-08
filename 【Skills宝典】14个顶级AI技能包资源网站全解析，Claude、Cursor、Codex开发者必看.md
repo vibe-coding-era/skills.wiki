@@ -1,4 +1,4 @@
-<html><head></head><body><section class="ybc-p">这篇文章详细介绍了 AI 代理技能（Agent Skills）的概念及其资源生态。以下是核心内容的总结：</section>
+<html><head></head><body><section class="ybc-p">这篇文章详细介绍了 AI 代理技能（Agent Skills）的概念及其资源生态。</section>
 <h3>一、什么是 Agent Skills？
 </h3><ul class="ybc-ul-component"><li class="ybc-li-component ybc-li-component_ul"><span class="ybc-li-component__dot-wp"></span><span class="ybc-li-component_content"><section class="ybc-p"><strong>定义</strong>：Skills 是 Anthropic 于 2025 年推出的 AI 能力扩展机制，是一种开放标准。它通过包含指令、脚本和资源的文件夹，让 AI 代理动态加载专业知识，在特定任务中像专家一样工作。</section>
 </span></li><li class="ybc-li-component ybc-li-component_ul"><span class="ybc-li-component__dot-wp"></span><span class="ybc-li-component_content"><section class="ybc-p"><strong>核心价值</strong>：</section>
